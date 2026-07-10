@@ -60,6 +60,23 @@ public class BookKind {
 		
 		return count;
 }
+	public boolean hasRenting() {
+	    if (book == null) {
+	        return false;
+	    }
+
+	    for (int i = 0; i < book.length; i++) {
+	        for (int j = 0; j < book[i].length; j++) {
+	            if ("貸出中".equals(book[i][j])) {
+	                return true;
+	            }
+	        }
+	    }
+
+	    return false;
+	}
+	
+
 	public  void see(int row,int row1,int borrowCount) {
 		
 		//ここに置くと呼び出されるたびにnew されるからだめArrayList<String> a1 =new ArrayList<>();

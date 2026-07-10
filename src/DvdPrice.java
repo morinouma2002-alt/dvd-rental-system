@@ -13,7 +13,7 @@ public class DvdPrice {
 		//showPrice(count1,count2,count3);
 	}
 	
-	public static void showPrice(String [] A) {
+	public static int showPrice(String [] A) {
 		
 		int new0 =0;
 		int normal=0;
@@ -31,6 +31,8 @@ public class DvdPrice {
 		}
 		sum+=new0+normal+old;
 		System.out.println("合計は"+(new0+normal+old)+"\\です");
+		
+		return sum;
 	}
 
 }
